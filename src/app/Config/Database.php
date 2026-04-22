@@ -26,7 +26,7 @@ class Database extends Config
      */
     public array $default = [
         'DSN'          => '',
-        'hostname'     => 'db',
+        'hostname'     => '127.0.0.1',
         'username'     => 'root',
         'password'     => 'cod31gn1t3',
         'database'     => 'codeigniter_db',
