@@ -6,3 +6,5 @@ src/vendor/*
 
 logs/
 *.log
+
+.kodik/rules
